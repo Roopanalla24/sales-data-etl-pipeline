@@ -1,0 +1,10 @@
+
+# Ignore temporary debugging file
+check_csv.py
+
+# Ignore generated database
+sales.db
+
+# Ignore Python cache
+__pycache__/
+*.pyc
